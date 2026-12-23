@@ -16,7 +16,7 @@
 
 I build whole systems: the services, the agents and the interface. That includes multi-agent AI with real memory, event-driven microservices, satellite evidence pipelines, and production tooling inside legacy enterprise stacks. I study computer science and mathematics in San&nbsp;Bernardino, California.
 
-**[Email me](mailto:Samiul27a@gmail.com)** &nbsp;·&nbsp; [Projects](#selected-work) &nbsp;·&nbsp; [Experience](#experience) &nbsp;·&nbsp; [Open Source](#open-source) &nbsp;·&nbsp; [Skills](#skills)
+**[Email me](mailto:Samiul27a@gmail.com)** &nbsp;·&nbsp; [Projects](#selected-work) &nbsp;·&nbsp; [Experience](#experience) &nbsp;·&nbsp; [Publications](#publications) &nbsp;·&nbsp; [Open Source](#open-source) &nbsp;·&nbsp; [Skills](#skills)
 
 <p align="center">
 <picture>
@@ -145,6 +145,29 @@ Fortune 500 · June to July 2026
 May to July 2024
 
 - Built Python pipelines that collected and processed **5,000+ TikTok posts** on oral nicotine products, with validation that kept data **99% consistent** across sources.
+
+<a id="publications"></a>
+
+## <picture><img src="assets/icon-publications.svg" width="28" height="28" alt=""></picture> Publications
+
+Health research, much of it using social media data. Full list on [Google Scholar](https://scholar.google.com/citations?hl=en&user=LVeArBgAAAAJ).
+
+- **[Exploring #Zyn-Related Video Content Posted by Zynfluencers on TikTok](https://doi.org/10.1080/10826084.2026.2624783)**<br>Samia Amin, Wayne Buente, Jerel-Dayne Duque, Andrew Mettias, **Sayed Mahmud Samiul Amin**, Scott K. Okamoto, Pallav Pokhrel. *Substance Use & Misuse*, 2026.
+- **[Public Engagement with Lung Cancer Screening Information: Topic Modeling of Lung Cancer-Related Reddit Posts](https://doi.org/10.3390/curroncol32100529)**<br>Aditi Jaiswal, Samia Amin, **Sayed M. S. Amin**, Donghee Nicole Lee, Sungshim Lani Park, Pallav Pokhrel. *Current Oncology*, 2025.
+- **[University Application Distress: An Instagram Based Investigation of Youth Experiences](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=LVeArBgAAAAJ&citation_for_view=LVeArBgAAAAJ:u-x6o8ySG0sC)**<br>**Sayed Mahmud Samiul Amin**. *International Journal of Research Publication and Reviews*, 2024.
+- **[Is There an Internet Addiction Escalating in COVID-19?](https://doi.org/10.31586/ojp.2021.111)**<br>**Sayed Mahmud Samiul Amin**. *Open Journal of Psychology*, 2021.
+
+<details>
+<summary><b>6 conference presentations</b></summary>
+
+- **Exploring Smoker Perceptions of Oral Nicotine Pouches: A Mixed-Method Proof-of-Concept Study.** American Public Health Association Annual Meeting, 2026.
+- **An mHealth-Based Rural Cardiac Rehabilitation and Smoking Cessation System: Proposal for a Proof-of-Concept Study.** 109th Annual Meeting of the Arkansas Academy of Science, Southern Arkansas University, 2026.
+- **Exploring the Role of Virtual Reality for Childbirth Induction to Improve Pain, Anxiety, and Maternal Experience.** Arkansas STEM Posters at the Capitol, 2026.
+- **Exploring Intention to Use Mobile Health Apps in Lung Cancer Treatment Adherence.** Arkansas INBRE Research Conference, 2025.
+- **Mobile App Use for Monitoring Physical Activity in Bangladeshi Students.** 29th Annual Research, Evidence-Based Practice and Performance Improvement in Healthcare, University of Southern California, 2025.
+- **The Impact of COVID-19 on the Mental Health of Adolescents: Global Scenario.** 4th Global Virtual Summit on Healthcare & Management, 2022.
+
+</details>
 
 <a id="open-source"></a>
 
