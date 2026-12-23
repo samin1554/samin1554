@@ -24,12 +24,12 @@ I build whole systems: the services, the agents and the interface. That includes
 
 ### Wildfire Evidence Agent
 
-<a href="https://github.com/samin1554/wildfire-evidence-agent"><picture>
+<p><a href="https://github.com/samin1554/wildfire-evidence-agent"><picture>
   <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/wildfire-dark-mobile.svg">
   <source media="(max-width: 900px)" srcset="assets/wildfire-light-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/wildfire-dark.svg">
   <img width="100%" src="assets/wildfire-light.svg" alt="Open the Wildfire Evidence Agent repository">
-</picture></a>
+</picture></a></p>
 
 Draw an area on a map, ask a question, and get an answer where each fact carries its source, observed time and limitations. Built solo, end to end.
 
@@ -43,12 +43,12 @@ Draw an area on a map, ask a question, and get an answer where each fact carries
 
 ### Life OS
 
-<a href="https://github.com/samin1554/Life-os"><picture>
+<p><a href="https://github.com/samin1554/Life-os"><picture>
   <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/life-os-dark-mobile.svg">
   <source media="(max-width: 900px)" srcset="assets/life-os-light-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/life-os-dark.svg">
   <img width="100%" src="assets/life-os-light.svg" alt="Open the Life OS repository. Diagram: a supervisor agent routes to 11 specialists: Focus, Health, Goals, Email, Research, Worker, Execution, Synthesis, Pattern Learning, Weekly Review and Chaos Triage.">
-</picture></a>
+</picture></a></p>
 
 A personal life coach run by 12 LangGraph agents. It learns your patterns and takes on the tasks you keep avoiding: drafting emails, planning realistic days, generating documents, and cutting an overwhelming day down to exactly 3 things.
 
@@ -59,12 +59,12 @@ A personal life coach run by 12 LangGraph agents. It learns your patterns and ta
 
 ### OpenBook
 
-<a href="https://github.com/samin1554/OpenBook"><picture>
+<p><a href="https://github.com/samin1554/OpenBook"><picture>
   <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/openbook-dark-mobile.svg">
   <source media="(max-width: 900px)" srcset="assets/openbook-light-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/openbook-dark.svg">
   <img width="100%" src="assets/openbook-light.svg" alt="Open the OpenBook repository. Diagram: a React frontend calls the auth, projects, documents and AI processing services. AI processing uses Kokoro text-to-speech and PostgreSQL with pgvector, documents are stored in MinIO, and services exchange events over RabbitMQ.">
-</picture></a>
+</picture></a></p>
 
 An open-source take on NotebookLM: 6 services that answer questions about your documents and turn them into podcasts, mind maps and slide decks. Built over 8 weeks.
 
@@ -75,12 +75,12 @@ An open-source take on NotebookLM: 6 services that answer questions about your d
 
 ### TechGenie
 
-<a href="https://github.com/samin1554/TechGenie"><picture>
+<p><a href="https://github.com/samin1554/TechGenie"><picture>
   <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/techgenie-dark-mobile.svg">
   <source media="(max-width: 900px)" srcset="assets/techgenie-light-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/techgenie-dark.svg">
   <img width="100%" src="assets/techgenie-light.svg" alt="Open the TechGenie repository">
-</picture></a>
+</picture></a></p>
 
 An AI career toolkit for developers. It scores GitHub profiles across 7 dimensions, writes ATS-optimized resumes and cover letters, finds skill gaps, and lists live jobs.
 
@@ -88,12 +88,12 @@ An AI career toolkit for developers. It scores GitHub profiles across 7 dimensio
 
 ### European Soccer Web App
 
-<a href="https://github.com/samin1554/European-Soccer-Web-App"><picture>
+<p><a href="https://github.com/samin1554/European-Soccer-Web-App"><picture>
   <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/soccer-dark-mobile.svg">
   <source media="(max-width: 900px)" srcset="assets/soccer-light-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/soccer-dark.svg">
   <img width="100%" src="assets/soccer-light.svg" alt="Open the European Soccer Web App repository">
-</picture></a>
+</picture></a></p>
 
 League data, standings and match browsing, with a TypeScript frontend and a Java backend.
 
@@ -101,12 +101,12 @@ League data, standings and match browsing, with a TypeScript frontend and a Java
 
 ### Fitness App
 
-<a href="https://github.com/samin1554/Fitness-App"><picture>
+<p><a href="https://github.com/samin1554/Fitness-App"><picture>
   <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/fitness-dark-mobile.svg">
   <source media="(max-width: 900px)" srcset="assets/fitness-light-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/fitness-dark.svg">
   <img width="100%" src="assets/fitness-light.svg" alt="Open the Fitness App repository">
-</picture></a>
+</picture></a></p>
 
 Logs workouts and tracks progress over time.
 
