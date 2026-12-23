@@ -7,8 +7,8 @@
 
 <p>
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-dark-mobile.svg">
-  <source media="(max-width: 600px)" srcset="assets/hero-light-mobile.svg">
+  <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/hero-dark-mobile.svg">
+  <source media="(max-width: 900px)" srcset="assets/hero-light-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
   <img width="100%" src="assets/hero-light.svg" alt="Sayed Amin, full-stack developer building multi-agent AI systems. A gold Art Deco sunburst rises behind a mountain range.">
 </picture>
@@ -16,18 +16,20 @@
 
 I build whole systems: the services, the agents and the interface. That includes multi-agent AI with real memory, event-driven microservices, satellite evidence pipelines, and production tooling inside legacy enterprise stacks. I study computer science and mathematics in San&nbsp;Bernardino, California.
 
-**[Email me](mailto:Samiul27a@gmail.com)** &nbsp;·&nbsp; [Projects](#selected-work) &nbsp;·&nbsp; [Experience](#experience) &nbsp;·&nbsp; [Open source](#open-source) &nbsp;·&nbsp; [Skills](#skills)
+**[Email me](mailto:Samiul27a@gmail.com)** &nbsp;·&nbsp; [Projects](#selected-work) &nbsp;·&nbsp; [Experience](#experience) &nbsp;·&nbsp; [Open Source](#open-source) &nbsp;·&nbsp; [Skills](#skills)
 
 <a id="selected-work"></a>
 
-## <img src="https://user-images.githubusercontent.com/74038190/216122069-5b8169d7-1d8e-4a13-b245-a8e4176c99f8.png" width="28" height="28" alt=""> Selected Work
+## <picture><img src="https://user-images.githubusercontent.com/74038190/216122069-5b8169d7-1d8e-4a13-b245-a8e4176c99f8.png" width="28" height="28" alt=""></picture> Selected Work
 
-<h3><a href="https://github.com/samin1554/wildfire-evidence-agent"><picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/wildfire-dark-mobile.svg">
-  <source media="(max-width: 600px)" srcset="assets/wildfire-light-mobile.svg">
+### Wildfire Evidence Agent
+
+<a href="https://github.com/samin1554/wildfire-evidence-agent"><picture>
+  <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/wildfire-dark-mobile.svg">
+  <source media="(max-width: 900px)" srcset="assets/wildfire-light-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/wildfire-dark.svg">
-  <img width="100%" src="assets/wildfire-light.svg" alt="Wildfire Evidence Agent: open the repository">
-</picture></a></h3>
+  <img width="100%" src="assets/wildfire-light.svg" alt="Open the Wildfire Evidence Agent repository">
+</picture></a>
 
 Draw an area on a map, ask a question, and get an answer where each fact carries its source, observed time and limitations. Built solo, end to end.
 
@@ -37,52 +39,84 @@ Draw an area on a map, ask a question, and get an answer where each fact carries
 - A Go API and a Python LangGraph worker talk over Redis Streams, with progress streamed live to a MapLibre interface.
 - A research tool, not an emergency service.
 
-<sub>Go · Python · LangGraph · React · MapLibre · PostGIS · Redis Streams · Docker</sub>
+**Built with:** Go · Python · LangGraph · React · MapLibre · PostGIS · Redis Streams · Docker
 
-<h3><a href="https://github.com/samin1554/Life-os"><picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/life-os-dark-mobile.svg">
-  <source media="(max-width: 600px)" srcset="assets/life-os-light-mobile.svg">
+### Life OS
+
+<a href="https://github.com/samin1554/Life-os"><picture>
+  <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/life-os-dark-mobile.svg">
+  <source media="(max-width: 900px)" srcset="assets/life-os-light-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/life-os-dark.svg">
-  <img width="100%" src="assets/life-os-light.svg" alt="Life OS: open the repository. A supervisor agent routes to 11 specialists: Focus, Health, Goals, Email, Research, Worker, Execution, Synthesis, Pattern Learning, Weekly Review and Chaos Triage.">
-</picture></a></h3>
+  <img width="100%" src="assets/life-os-light.svg" alt="Open the Life OS repository. Diagram: a supervisor agent routes to 11 specialists: Focus, Health, Goals, Email, Research, Worker, Execution, Synthesis, Pattern Learning, Weekly Review and Chaos Triage.">
+</picture></a>
 
 A personal life coach run by 12 LangGraph agents. It learns your patterns and takes on the tasks you keep avoiding: drafting emails, planning realistic days, generating documents, and cutting an overwhelming day down to exactly 3 things.
 
 - Semantic memory in ChromaDB, Gmail through OAuth, and bring-your-own-key support for 9 LLM providers.
 - The hosted version is offline because of VPC costs. Code is available on request.
 
-<sub>Next.js · FastAPI · LangGraph · PostgreSQL · ChromaDB · Redis · Clerk</sub>
+**Built with:** Next.js · FastAPI · LangGraph · PostgreSQL · ChromaDB · Redis · Clerk
 
-<h3><a href="https://github.com/samin1554/OpenBook"><picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/openbook-dark-mobile.svg">
-  <source media="(max-width: 600px)" srcset="assets/openbook-light-mobile.svg">
+### OpenBook
+
+<a href="https://github.com/samin1554/OpenBook"><picture>
+  <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/openbook-dark-mobile.svg">
+  <source media="(max-width: 900px)" srcset="assets/openbook-light-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/openbook-dark.svg">
-  <img width="100%" src="assets/openbook-light.svg" alt="OpenBook: open the repository. A React frontend calls the auth, projects, documents and AI processing services. AI processing uses Kokoro text-to-speech and PostgreSQL with pgvector, documents are stored in MinIO, and services exchange events over RabbitMQ.">
-</picture></a></h3>
+  <img width="100%" src="assets/openbook-light.svg" alt="Open the OpenBook repository. Diagram: a React frontend calls the auth, projects, documents and AI processing services. AI processing uses Kokoro text-to-speech and PostgreSQL with pgvector, documents are stored in MinIO, and services exchange events over RabbitMQ.">
+</picture></a>
 
 An open-source take on NotebookLM: 6 services that answer questions about your documents and turn them into podcasts, mind maps and slide decks. Built over 8 weeks.
 
 - Retrieval with pgvector and LLaMA&nbsp;3.3&nbsp;70B, and event-driven messaging over RabbitMQ.
 - Async podcast generation with 67 voices, plus Stripe billing.
 
-<sub>Spring Boot · FastAPI · React · TypeScript · pgvector · RabbitMQ · Docker · Stripe</sub>
+**Built with:** Spring Boot · FastAPI · React · TypeScript · pgvector · RabbitMQ · Docker · Stripe
 
-### More Projects
+### TechGenie
 
-**[TechGenie](https://github.com/samin1554/TechGenie)** is an AI career toolkit for developers. It scores GitHub profiles across 7 dimensions, writes ATS-optimized resumes and cover letters, finds skill gaps, and lists live jobs.<br>
-<sub>Next.js · FastAPI · PostgreSQL · OAuth2 · Stripe</sub>
+<a href="https://github.com/samin1554/TechGenie"><picture>
+  <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/techgenie-dark-mobile.svg">
+  <source media="(max-width: 900px)" srcset="assets/techgenie-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/techgenie-dark.svg">
+  <img width="100%" src="assets/techgenie-light.svg" alt="Open the TechGenie repository">
+</picture></a>
 
-**[European Soccer Web App](https://github.com/samin1554/European-Soccer-Web-App)** covers league data, standings and match browsing.<br>
-<sub>TypeScript · Java · Spring Boot</sub>
+An AI career toolkit for developers. It scores GitHub profiles across 7 dimensions, writes ATS-optimized resumes and cover letters, finds skill gaps, and lists live jobs.
 
-**[Fitness App](https://github.com/samin1554/Fitness-App)** logs workouts and tracks progress over time.<br>
-<sub>Java · Spring Boot · React</sub>
+**Built with:** Next.js · FastAPI · PostgreSQL · OAuth2 · Stripe
+
+### European Soccer Web App
+
+<a href="https://github.com/samin1554/European-Soccer-Web-App"><picture>
+  <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/soccer-dark-mobile.svg">
+  <source media="(max-width: 900px)" srcset="assets/soccer-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/soccer-dark.svg">
+  <img width="100%" src="assets/soccer-light.svg" alt="Open the European Soccer Web App repository">
+</picture></a>
+
+League data, standings and match browsing, with a TypeScript frontend and a Java backend.
+
+**Built with:** TypeScript · Java · Spring Boot
+
+### Fitness App
+
+<a href="https://github.com/samin1554/Fitness-App"><picture>
+  <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/fitness-dark-mobile.svg">
+  <source media="(max-width: 900px)" srcset="assets/fitness-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/fitness-dark.svg">
+  <img width="100%" src="assets/fitness-light.svg" alt="Open the Fitness App repository">
+</picture></a>
+
+Logs workouts and tracks progress over time.
+
+**Built with:** Java · Spring Boot · React
 
 [Browse all repositories](https://github.com/samin1554?tab=repositories)
 
 <a id="experience"></a>
 
-## <img src="https://user-images.githubusercontent.com/74038190/216122028-c05b52fb-983e-4ee8-8811-6f30cd9ea5d5.png" width="28" height="28" alt=""> Experience
+## <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/icon-experience.png"><img src="https://user-images.githubusercontent.com/74038190/216122028-c05b52fb-983e-4ee8-8811-6f30cd9ea5d5.png" width="28" height="28" alt=""></picture> Experience
 
 ### Software Engineering Intern, Murphy USA
 
@@ -107,7 +141,7 @@ May to July 2024
 
 <a id="open-source"></a>
 
-## <img src="https://user-images.githubusercontent.com/74038190/212284068-b4ee9a5c-331c-4d18-9481-53dd6b9debd5.gif" width="28" height="28" alt=""> Open Source
+## <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/icon-open-source.png"><img src="https://user-images.githubusercontent.com/74038190/212284068-b4ee9a5c-331c-4d18-9481-53dd6b9debd5.gif" width="28" height="28" alt=""></picture> Open Source
 
 - **[Notte](https://github.com/nottelabs/notte):** designed and implemented prefix-based model validation for LLM providers, addressing a gap a maintainer had identified.
 - **[Hermes Agent](https://github.com/NousResearch/hermes-agent):** added a Semantic Scholar research skill covering 9 API endpoint types, alongside the existing arXiv skill.
@@ -115,7 +149,7 @@ May to July 2024
 
 <a id="skills"></a>
 
-## <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="28" height="28" alt=""> Skills
+## <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/icon-skills.png"><img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="28" height="28" alt=""></picture> Skills
 
 | Area | Tools |
 | :-- | :-- |
@@ -129,9 +163,9 @@ May to July 2024
 
 **Education:** B.S. Computer Science & Mathematics, California State University, San Bernardino. GPA 4.0, expected 2027–2028.
 
-<p align="center"><img width="420" src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" alt=""></p>
+<p align="center"><img width="420" src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" alt="Animated illustration: a developer at a desk with 2 monitors"></p>
 
-## <img src="https://user-images.githubusercontent.com/74038190/216122049-276bc7a5-c760-4849-805a-995d8fa6ea13.png" width="28" height="28" alt=""> Activity
+## <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/icon-activity.png"><img src="https://user-images.githubusercontent.com/74038190/216122049-276bc7a5-c760-4849-805a-995d8fa6ea13.png" width="28" height="28" alt=""></picture> Activity
 
 <!-- Pac-Man is drawn by .github/workflows/main.yml and pushed to the `output` branch. -->
 <p>
@@ -148,17 +182,17 @@ May to July 2024
 </picture>
 </p>
 
-<p align="center"><img width="100%" src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/80728820-e06b-4f96-9c9e-9df46f0cc0a5" alt=""></p>
+<p align="center"><img width="100%" src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/80728820-e06b-4f96-9c9e-9df46f0cc0a5" alt="Animated illustration: a laptop connected to floating screens"></p>
 
-## <img src="https://user-images.githubusercontent.com/74038190/216122065-2f028bae-25d6-4a3c-bc9f-175394ed5011.png" width="28" height="28" alt=""> Contact
+## <picture><img src="https://user-images.githubusercontent.com/74038190/216122065-2f028bae-25d6-4a3c-bc9f-175394ed5011.png" width="28" height="28" alt=""></picture> Contact
 
 Open to work on multi-agent AI systems, full-stack SaaS and enterprise integrations.
 
 **[Samiul27a@gmail.com](mailto:Samiul27a@gmail.com)**
 
 <p>
-<img src="https://user-images.githubusercontent.com/74038190/214375120-7b484054-1907-4c4d-96d9-eb76cd91ee49.gif" width="200" alt="">
-<img src="https://user-images.githubusercontent.com/74038190/216649426-0c2ee152-84d8-4707-85c4-27a378d2f78a.gif" width="120" alt="">
+<img src="https://user-images.githubusercontent.com/74038190/214375120-7b484054-1907-4c4d-96d9-eb76cd91ee49.gif" width="200" alt="Animated illustration: a friendly robot face">
+<img src="https://user-images.githubusercontent.com/74038190/216649426-0c2ee152-84d8-4707-85c4-27a378d2f78a.gif" width="120" alt="Animated illustration: a penguin typing on a laptop">
 </p>
 
 *Build the system. Then get out of its way.*
