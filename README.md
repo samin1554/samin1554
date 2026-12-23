@@ -18,6 +18,13 @@ I build whole systems: the services, the agents and the interface. That includes
 
 **[Email me](mailto:Samiul27a@gmail.com)** &nbsp;·&nbsp; [Projects](#selected-work) &nbsp;·&nbsp; [Experience](#experience) &nbsp;·&nbsp; [Open Source](#open-source) &nbsp;·&nbsp; [Skills](#skills)
 
+<p align="center">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-3d-still.webp">
+  <img width="700" src="assets/hero-3d.webp" alt="Animated 3D sculpture: a server stack topped with keycaps, floating above a glowing base inside two spinning gold and teal rings">
+</picture>
+</p>
+
 <a id="selected-work"></a>
 
 ## <picture><img src="https://user-images.githubusercontent.com/74038190/216122069-5b8169d7-1d8e-4a13-b245-a8e4176c99f8.png" width="28" height="28" alt=""></picture> Selected Work
